@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: motion-mcp
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: MOTION_API_KEY
+        sync: false
